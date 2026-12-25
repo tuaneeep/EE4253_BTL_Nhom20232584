@@ -66,7 +66,9 @@ Dữ liệu gốc `university_large` có khoảng trắng cuối (ví dụ `'A '
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Điểm | `4.0` | `3.7` | `3.3` | `3.0` | `2.7` | `2.3` | `2.0` | `1.7` | `1.3` | `1.0` | `0.7` | `0.0` | Bỏ qua |
 
-$$\text{GPA} = \frac{\sum (\text{course.credits} \times \text{grade\_point})}{\sum \text{course.credits}}$$
+```text
+GPA = SUM(course.credits * grade_point) / SUM(course.credits)
+```
 
 > **Mốc đối chiếu dữ liệu gốc:** sinh viên `ID = '123'` (`Wingb`, khoa `Civil Eng.`) có `tot_cred = 86`, nhưng tổng tín chỉ có điểm trong `takes` là **`44`** (13 lượt đăng ký) và GPA tính đúng là **`2.89`**.
 
