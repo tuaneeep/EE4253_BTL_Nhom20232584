@@ -1,0 +1,10 @@
+test_id,student_id,query_id,function_name,test_type,input_or_precondition,expected_result,actual_result,status,evidence_file
+T01,20232584,Q01,policy_list,normal,Chay sau khi nap 05_extra_data.sql,Hien thi 4 chinh sach mau,Hien thi dung 4 chinh sach mau (WARN_LOW_GPA;WARN_STRICT;SCHOL_EXCELLENT;SCHOL_MERIT),PASS,evidence/members/20232584/Q01_T01.png
+T02,20232584,Q01,policy_add,normal,Them policy_code TEST_POL hop le,Them thanh cong 1 dong,Da them TEST_POL thanh cong (1 dong),PASS,evidence/members/20232584/Q01_T01.png
+T03,20232584,Q02,policy_delete,error,Xoa SCHOL_EXCELLENT da co ban ghi trong student_assessment,Bao loi rang buoc FK khong xoa duoc,Bi chan voi loi khoa ngoai 1451 RESTRICT dung thiet ke,PASS,evidence/members/20232584/Q02_T03.png
+T04,20232600,Q03,show_student_gpa,normal,Nhap ma sinh vien 123,Hien thi GPA tinh tu takes va course (khong dung tot_cred),Wingb | Civil Eng. | 44 tin chi | GPA 2.89,PASS,evidence/members/20232600/Q03_T04.png
+T05,20232600,Q03,list_warning_students,normal,Chon WARN_LOW_GPA,Liet ke SV co GPA <= 2.50 va graded_credits >= 6,Hien thi danh sach canh bao hoc tap theo WARN_LOW_GPA,PASS,evidence/members/20232600/Q03_T04.png
+T06,20232600,Q04,list_scholarship_candidates,normal,Chon SCHOL_EXCELLENT,Liet ke SV co GPA >= 3.60 va graded_credits >= 12,Hien thi 2 ung vien: 19362 (3.67) va 98619 (3.64),PASS,evidence/members/20232600/Q04_T06.png
+T07,20232583,Q05,run_assessment_batch,normal,Chay dot danh gia voi batch_code moi BATCH_01,COMMIT thanh cong va luu ket qua vao student_assessment,COMMIT thanh cong va luu ket qua BATCH_01,PASS,evidence/members/20232583/Q05_T07.png
+T08,20232583,Q05,run_assessment_batch,error,Chay lai trung batch_code BATCH_01 de kich hoat loi UNIQUE,ROLLBACK giu nguyen trang thai DB cu,Phat sinh loi trung 1062 va ROLLBACK an toan,PASS,evidence/members/20232583/Q05_T07.png
+T09,20232583,Q06,report_by_department,normal,Chay bao cao thong ke theo khoa,Hien thi so SV co diem/GPA TB/canh bao/hoc bong tung khoa,Hien thi day du 20 khoa voi GPA TB va so luong canh bao/hoc bong,PASS,evidence/members/20232583/Q06_T09.png

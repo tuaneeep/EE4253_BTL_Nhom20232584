@@ -1,0 +1,16 @@
+# Cau hinh co mat khau that (TUYET DOI KHONG push len Git)
+db.cnf
+
+# Thu muc va file bien dich
+build/
+*.exe
+*.dll
+*.a
+*.def
+*.o
+
+# File nen va IDE tam
+*.zip
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+student_id,full_name,query_id,query_summary,sql_file,c_function,source_file,test_ids,evidence_files
+20232584,Nguyễn Phi Long,Q01,Xem va them/cap nhat chinh sach academic_policy,sql/04_extra_schema.sql,policy_list;policy_add;policy_update,src/policy.c,T01;T02,evidence/members/20232584/Q01_T01.png
+20232584,Nguyễn Phi Long,Q02,Xoa chinh sach academic_policy co kiem tra khoa ngoai,sql/04_extra_schema.sql,policy_delete,src/policy.c,T03,evidence/members/20232584/Q02_T03.png
+20232600,Đỗ Hữu Tuấn,Q03,Tinh GPA tu takes/course theo bang quy doi grade va xuat danh sach canh bao,sql/06_test.sql,show_student_gpa;list_warning_students,src/assessment.c,T04;T05,evidence/members/20232600/Q03_T04.png
+20232600,Đỗ Hữu Tuấn,Q04,Sinh danh sach ung vien hoc bong theo chinh sach SCHOLARSHIP,sql/06_test.sql,list_scholarship_candidates,src/assessment.c,T06,evidence/members/20232600/Q04_T06.png
+20232583,Nguyễn Văn Linh,Q05,Transaction chay dot danh gia va luu ket qua student_assessment (COMMIT/ROLLBACK),sql/04_extra_schema.sql,run_assessment_batch,src/assessment.c,T07;T08,evidence/members/20232583/Q05_T07.png
+20232583,Nguyễn Văn Linh,Q06,Bao cao thong ke GPA/canh bao/hoc bong theo khoa (GROUP BY),sql/06_test.sql,report_by_department,src/report.c,T09,evidence/members/20232583/Q06_T09.png

@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "group_id": "Nhom20232584",
+  "assignment_id": "10",
+  "assignment_title": "Canh bao hoc tap va xet hoc bong theo quy tac",
+  "database_schema": "university_btl_nhom20232584",
+  "members": [
+    {
+      "student_id": "20232584",
+      "full_name": "Nguyễn Phi Long"
+    },
+    {
+      "student_id": "20232583",
+      "full_name": "Nguyễn Văn Linh"
+    },
+    {
+      "student_id": "20232600",
+      "full_name": "Đỗ Hữu Tuấn"
+    }
+  ]
+}
